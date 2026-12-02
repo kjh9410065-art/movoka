@@ -1,0 +1,36 @@
+/* MOVOKA 관심 공연·달력, 기존 공연 카드와 테마를 그대로 유지합니다. */
+.fav-panel{background:#fff;border:1px solid #e5e7ee;border-radius:17px;margin:0 0 24px;padding:21px}
+.fav-head{display:flex;gap:16px;align-items:center;justify-content:space-between}
+.fav-head h2{font-size:20px;margin:0 0 4px}.fav-head p{font-size:12px;color:#73798a;margin:0;line-height:1.7}
+.fav-head button,.fav-cal-nav button,.fav-ics{cursor:pointer;min-height:40px;border:1px solid #cdd1dc;border-radius:10px;background:#fff;color:#171923;padding:8px 13px;font:inherit;font-weight:800}
+.fav-head button{color:#5b5bd6;border-color:#b6b6ee;white-space:nowrap}
+.fav-body[hidden]{display:none}.fav-body{margin-top:19px;border-top:1px solid #e5e7ee;padding-top:18px}
+.fav-cal-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.fav-cal-nav strong{font-size:16px}
+.fav-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:21px}
+.fav-weekday,.fav-day{text-align:center;padding:9px 2px;border-radius:8px;min-width:0;font-size:12px}
+.fav-weekday{font-weight:800;color:#73798a}.fav-day{border:1px solid #ececf2;background:#f8f9fc;min-height:41px}
+.fav-day.is-empty{background:transparent;border-color:transparent}
+.fav-day.has-show{background:#e7e7ff;color:#3630ac;border-color:#c7c5f9;font-weight:900}
+.fav-day.is-today{outline:2px solid #5b5bd6;outline-offset:-2px}
+.fav-list{display:grid;gap:10px}.fav-entry{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:14px;border:1px solid #e5e7ee;border-radius:13px;background:#fafbff}
+.fav-entry strong{display:block;font-size:14px}.fav-entry small{display:block;margin-top:5px;font-size:12px;color:#73798a}
+.fav-entry-actions{display:flex;align-items:end;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.fav-entry-actions label{display:grid;gap:4px;font-size:11px;font-weight:800}
+.fav-entry-actions input{padding:8px;border:1px solid #cdd1dc;border-radius:9px;background:#fff;color:#171923;min-width:140px}
+.fav-ics{font-size:12px;color:#5b5bd6;border-color:#b6b6ee}
+.fav-remove{border:0;background:transparent;color:#666;font-weight:800;cursor:pointer;font-size:12px}
+.fav-save{border:1px solid #dedff2;border-radius:9px;background:#f5f5ff;color:#514bb9;padding:7px 9px;cursor:pointer;font-size:12px;font-weight:800;margin-top:8px;width:100%}
+.fav-save[aria-pressed=true]{background:#e5e6ff;color:#352f9f;border-color:#9c9ad9}
+#fav-message{font-size:12px;color:#73798a;line-height:1.6;margin:10px 0 0}
+body.dark .fav-panel,body.dark .fav-head button,body.dark .fav-cal-nav button,body.dark .fav-ics{background:#20232a;color:#f1f3f6;border-color:#343944}
+body.dark .fav-head p,body.dark #fav-message,body.dark .fav-weekday,body.dark .fav-entry small{color:#b8becb}
+body.dark .fav-body{border-color:#343944}
+body.dark .fav-day{background:#292d36;color:#e6e7f1;border-color:#343944}
+body.dark .fav-day.is-empty{background:transparent;border-color:transparent}
+body.dark .fav-day.has-show{background:#32305e;color:#dcdcff;border-color:#625f9e}
+body.dark .fav-entry{background:#252932;border-color:#343944}
+body.dark .fav-entry-actions input{background:#252932;color:#f1f3f6;border-color:#484e5c}
+body.dark .fav-save{background:#32305e;color:#dedcff;border-color:#625f9e}
+body.dark .fav-remove{color:#c3c9d6}
+@media(max-width:700px){.fav-panel{padding:16px}.fav-head{align-items:start;flex-direction:column}.fav-entry{align-items:stretch;flex-direction:column}.fav-entry-actions{justify-content:flex-start}.fav-calendar{gap:3px}.fav-day{min-height:36px;padding:7px 0}}
